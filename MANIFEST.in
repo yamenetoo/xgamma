@@ -1,0 +1,3 @@
+include LICENSE CHANGELOG.md CITATION.cff mkdocs.yml PUBLISHING.md
+recursive-include tests *.py
+recursive-include docs *.md *.py *.js *.css *.png

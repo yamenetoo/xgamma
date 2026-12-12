@@ -1,0 +1,5 @@
+.md-typeset pre, .md-typeset code, .md-typeset .arithmatex { direction: ltr; unicode-bidi: isolate; }
+.md-typeset img { max-width: 100%; background: #fff; }
+/* right-to-left pages: keep numbers, signs and DOIs in their own order */
+[dir="rtl"] .md-typeset td { unicode-bidi: plaintext; }
+[dir="rtl"] .md-typeset a[href^="http"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }

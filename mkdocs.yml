@@ -1,0 +1,50 @@
+site_name: xgamma
+site_description: The Xgamma distribution and its generalisations
+exclude_docs: |
+  build_reference.py
+theme:
+  name: material
+  features: [navigation.sections, navigation.top, content.code.copy, toc.follow]
+  font: false
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc: {permalink: true}
+  - pymdownx.arithmatex: {generic: true}
+  - pymdownx.highlight
+  - pymdownx.superfences
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+extra_css: [javascripts/extra.css]
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - {locale: en, default: true, name: English, build: true}
+        - locale: ar
+          name: العربية
+          build: true
+          nav_translations: {Home: الرئيسية, Getting started: البدء, Theory: النظرية, Estimation: التقدير والمطابقة, Generators: المولِّدات, Tutorial: درس تطبيقي, API: الدوال, FAQ: أسئلة وموثوقية, Distributions: التوزيعات, Core: الأساس, Transforms: التحويلات, Generated: المولَّدة, XG-G families: عائلتا XG-G, Derived and others: المشتقة وغيرها, Counts: العدّ}
+        - locale: fa
+          name: فارسی
+          build: true
+          nav_translations: {Home: خانه, Getting started: شروع, Theory: نظریه, Estimation: برآورد و برازش, Generators: مولدها, Tutorial: آموزش کاربردی, API: توابع, FAQ: پرسش‌ها و اعتبار, Distributions: توزیع‌ها, Core: پایه, Transforms: تبدیل‌ها, Generated: تولیدشده, XG-G families: خانواده‌های XG-G, Derived and others: مشتق و دیگر, Counts: شمارشی}
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Theory: theory.md
+  - Estimation: estimation.md
+  - Generators: generators.md
+  - Tutorial: tutorial.md
+  - Distributions:
+      - Core: reference/core.md
+      - Transforms: reference/transforms.md
+      - Generated: reference/generated.md
+      - XG-G families: reference/families.md
+      - Derived and others: reference/derived.md
+      - Counts: reference/counts.md
+  - API: api.md
+  - FAQ: faq.md
