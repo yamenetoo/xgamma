@@ -1,7 +1,13 @@
+## Test environments
+
+* GitHub Actions: Windows (R release), macOS (R release), Ubuntu (R release, devel, oldrel-1)
+* Local: Ubuntu 24.04, R 4.3.3, `R CMD check --as-cran`
+
 ## R CMD check results
 
-R 4.3.3, Ubuntu 24.04, `R CMD check --as-cran` (manual built with R_RD4PDF="times,hyper"):
-0 errors, 0 warnings, 1 note ("unable to verify current time": no access to a time server
-on the check machine). The URL and remote-repository checks could not be run there.
+0 errors | 0 warnings | 0 notes on GitHub Actions.
+Locally there was one note, "unable to verify current time" (no time server reachable).
+
+## Notes
 
 This is a new submission.
