@@ -56,6 +56,8 @@ construction matches the paper that named it.
 
 The same 59 distributions are available in R as `xgammafam`, in [`r/xgammafam`](r/xgammafam) (not yet on CRAN):
 
+[![R-CMD-check](https://github.com/yamenetoo/xgamma/actions/workflows/r-check.yml/badge.svg)](https://github.com/yamenetoo/xgamma/actions/workflows/r-check.yml)
+
 ```r
 remotes::install_github("yamenetoo/xgamma", subdir = "r/xgammafam")
 ```
