@@ -3,9 +3,8 @@
 The **Xgamma distribution and its generalisations**: 59 continuous and count distributions with the
 familiar `scipy.stats` interface, fitting for complete and censored data, and goodness-of-fit tools.
 
-Documentation: [English](https://github.com/yamenetoo/xgamma/blob/main/docs/index.md) ·
-[العربية](https://github.com/yamenetoo/xgamma/blob/main/docs/index.ar.md) ·
-[فارسی](https://github.com/yamenetoo/xgamma/blob/main/docs/index.fa.md)
+**Documentation:** <https://yamenetoo.github.io/xgamma/> ([العربية](https://yamenetoo.github.io/xgamma/ar/) ·
+[فارسی](https://yamenetoo.github.io/xgamma/fa/))
 
 ## Install
 

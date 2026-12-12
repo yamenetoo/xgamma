@@ -1,3 +1,5 @@
+<p align="center" markdown>![xgamma logo](logo/icon.svg){ width="130" }</p>
+
 # xgamma
 
 حزمة بايثون **لتوزيع Xgamma وتعميماته**: ‏59 توزيعاً بواجهة واحدة، هي الواجهة التي تعرفها من `scipy.stats`.
@@ -21,6 +23,8 @@
 | بناء توزيعات جديدة من أي أساس | [المولِّدات](generators.md) |
 | متابعة تحليل كامل | [الدرس التطبيقي](tutorial.md) |
 | البحث عن توزيع بعينه | [الأساس](reference/core.md)، [التحويلات](reference/transforms.md)، [المولَّدة](reference/generated.md)، [XG-G](reference/families.md)، [المشتقة](reference/derived.md)، [العدّ](reference/counts.md) |
+| معرفة مصدر كل صيغة | [المراجع](references.md) |
+| معرفة ما تغيّر | [سجل التغييرات](changelog.md) |
 
 ## اختيار التوزيع
 

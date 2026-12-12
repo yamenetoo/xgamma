@@ -1,37 +1,104 @@
 site_name: xgamma
-site_description: The Xgamma distribution and its generalisations
-exclude_docs: |
-  build_reference.py
+site_description: The Xgamma distribution and its generalisations - 59 laws with a scipy.stats interface, fitting and goodness of fit in Python.
+site_url: https://yamenetoo.github.io/xgamma/
+repo_url: https://github.com/yamenetoo/xgamma
+repo_name: yamenetoo/xgamma
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 M. Yamen AL-Mohamad - GPL-3.0-or-later
+
 theme:
   name: material
-  features: [navigation.sections, navigation.top, content.code.copy, toc.follow]
-  font: false
-markdown_extensions:
-  - tables
-  - admonition
-  - attr_list
-  - toc: {permalink: true}
-  - pymdownx.arithmatex: {generic: true}
-  - pymdownx.highlight
-  - pymdownx.superfences
-extra_javascript:
-  - javascripts/mathjax.js
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-extra_css: [javascripts/extra.css]
+  logo: logo/icon.svg
+  favicon: logo/icon.png
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+
+exclude_docs: |
+  build_reference.py
+
 plugins:
   - search
   - i18n:
       docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
       languages:
-        - {locale: en, default: true, name: English, build: true}
+        - locale: en
+          default: true
+          name: English
+          build: true
         - locale: ar
           name: العربية
           build: true
-          nav_translations: {Home: الرئيسية, Getting started: البدء, Theory: النظرية, Estimation: التقدير والمطابقة, Generators: المولِّدات, Tutorial: درس تطبيقي, API: الدوال, FAQ: أسئلة وموثوقية, Distributions: التوزيعات, Core: الأساس, Transforms: التحويلات, Generated: المولَّدة, XG-G families: عائلتا XG-G, Derived and others: المشتقة وغيرها, Counts: العدّ}
+          site_description: توزيع Xgamma وتعميماته - 59 توزيعاً بواجهة scipy.stats مع التقدير وجودة المطابقة في بايثون.
+          nav_translations:
+            Home: الرئيسية
+            Getting started: البدء
+            Theory: النظرية
+            Estimation: التقدير والمطابقة
+            Generators: المولِّدات
+            Tutorial: درس تطبيقي
+            Distributions: التوزيعات
+            Core: الأساس
+            Transforms: التحويلات
+            Generated: المولَّدة
+            XG-G families: عائلتا XG-G
+            Derived and others: المشتقة وغيرها
+            Counts: العدّ
+            API reference: مرجع الدوال
+            FAQ: أسئلة وموثوقية
+            References: المراجع
+            Changelog: سجل التغييرات
         - locale: fa
           name: فارسی
           build: true
-          nav_translations: {Home: خانه, Getting started: شروع, Theory: نظریه, Estimation: برآورد و برازش, Generators: مولدها, Tutorial: آموزش کاربردی, API: توابع, FAQ: پرسش‌ها و اعتبار, Distributions: توزیع‌ها, Core: پایه, Transforms: تبدیل‌ها, Generated: تولیدشده, XG-G families: خانواده‌های XG-G, Derived and others: مشتق و دیگر, Counts: شمارشی}
+          site_description: توزیع Xgamma و تعمیم‌های آن - ۵۹ توزیع با رابط scipy.stats همراه با برآورد و نیکویی برازش در پایتون.
+          nav_translations:
+            Home: خانه
+            Getting started: شروع
+            Theory: نظریه
+            Estimation: برآورد و برازش
+            Generators: مولدها
+            Tutorial: آموزش کاربردی
+            Distributions: توزیع‌ها
+            Core: پایه
+            Transforms: تبدیل‌ها
+            Generated: تولیدشده
+            XG-G families: خانواده‌های XG-G
+            Derived and others: مشتق و دیگر
+            Counts: شمارشی
+            API reference: مرجع توابع
+            FAQ: پرسش‌ها و اعتبار
+            References: منابع
+            Changelog: تغییرات نسخه‌ها
+
+extra_css:
+  - stylesheets/extra.css
+
 nav:
   - Home: index.md
   - Getting started: getting-started.md
@@ -46,5 +113,34 @@ nav:
       - XG-G families: reference/families.md
       - Derived and others: reference/derived.md
       - Counts: reference/counts.md
-  - API: api.md
+  - API reference: api.md
   - FAQ: faq.md
+  - References: references.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yamenetoo/xgamma
+    - icon: fontawesome/brands/python
+      link: https://pypi.org/project/xgamma/

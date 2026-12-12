@@ -326,6 +326,30 @@ def entry(name, dist, lang, i):
     return "\n".join(out)
 
 
+def references():
+    """docs/references*.md from the source identifiers stored in the package."""
+    head = dict(en=("References", "Sources recorded for the distributions of this package. A source listed here was "
+                    "not necessarily read in full; see the status of each distribution.", "Source", "Used for"),
+                ar=("المراجع", "المصادر المسجَّلة لتوزيعات الحزمة. ورود المصدر هنا لا يعني أنه قُرئ كاملاً؛ انظر حالة كل توزيع.",
+                    "المصدر", "مستعمل في"),
+                fa=("منابع", "منابع ثبت‌شده برای توزیع‌های بسته. آمدن یک منبع در این‌جا به معنای خواندن کامل آن نیست؛ وضعیت هر توزیع را ببینید.",
+                    "منبع", "کاربرد در"))
+    used = {}
+    for name, dist in xg.REGISTRY.items():
+        if dist.source:
+            used.setdefault(dist.source, []).append((name, PAGE_OF[dist.group]))
+    for lang, (title, intro, col1, col2) in head.items():
+        rows = []
+        for src in sorted(used):
+            url = "https://arxiv.org/abs/" + src[6:] if src.startswith("arXiv:") else \
+                "https://doi.org/" + src.replace("(", "%28").replace(")", "%29")
+            links = ", ".join(f"[`{n}`](reference/{page}.md#{n})" for n, page in used[src])
+            rows.append(f"| [{src}]({url}) | {links} |")
+        text = [f"# {title}", "", intro, "", f"| {col1} | {col2} |", "|---|---|", *rows, ""]
+        suffix = "" if lang == "en" else "." + lang
+        (ROOT / "docs" / f"references{suffix}.md").write_text("\n".join(text), encoding="utf-8")
+
+
 def main():
     missing = sorted(set(xg.REGISTRY) - set(D))
     assert not missing, missing
@@ -340,6 +364,7 @@ def main():
             text += [entry(n, xg.REGISTRY[n], lang, i) for n in names]
             suffix = "" if lang == "en" else "." + lang
             (OUT / f"{page}{suffix}.md").write_text("\n".join(text), encoding="utf-8")
+    references()
     print(len(D), "distributions documented in", len(LANGS), "languages")
 
 

@@ -1,3 +1,5 @@
+<p align="center" markdown>![xgamma logo](logo/icon.svg){ width="130" }</p>
+
 # xgamma
 
 A Python package for the **Xgamma distribution and its generalisations**: 59 distributions behind one
@@ -23,6 +25,8 @@ Lindley law. Many extensions have been published under different names and param
 | build new distributions from any baseline | [Generators](generators.md) |
 | follow a full analysis | [Tutorial](tutorial.md) |
 | look up one distribution | [Core](reference/core.md), [Transforms](reference/transforms.md), [Generated](reference/generated.md), [XG-G](reference/families.md), [Derived](reference/derived.md), [Counts](reference/counts.md) |
+| see where each formula comes from | [References](references.md) |
+| see what changed | [Changelog](changelog.md) |
 
 ## Choosing a distribution
 

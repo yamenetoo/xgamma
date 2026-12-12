@@ -40,3 +40,18 @@
 | `frozen()` | التوزيع المطابَق |
 | `gof(bootstrap=0, seed=None)` | KS وCvM وAD |
 | `summary()` | تقرير مقروء |
+
+## تواقيع الدوال
+
+```python
+xg.fit(dist, data=None, method='mle', right=None, left=None, interval=None, fixed=None, start=None, se=True)
+xg.compare(data, dists, **kw)
+xg.catalogue()
+xg.xg_g(baseline, theta)
+xg.odds_xg_g(baseline, theta)
+xg.bivariate_pdf(x, y, theta1, theta2, rho)
+xg.bivariate_cdf(x, y, theta1, theta2, rho)
+xg.bivariate_rvs(size, theta1, theta2, rho, random_state=None)
+xg.alpha_from_quasi(eta, th)
+xg.alpha_from_new_extended(b, th)
+```

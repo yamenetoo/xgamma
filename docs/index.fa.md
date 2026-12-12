@@ -1,3 +1,5 @@
+<p align="center" markdown>![xgamma logo](logo/icon.svg){ width="130" }</p>
+
 # xgamma
 
 بسته‌ای پایتون برای **توزیع Xgamma و تعمیم‌های آن**: ۵۹ توزیع با یک رابط، همان رابطی که از `scipy.stats` می‌شناسید.
@@ -21,6 +23,8 @@
 | از هر توزیع پایه، توزیع تازه بسازید | [مولدها](generators.md) |
 | یک تحلیل کامل را دنبال کنید | [آموزش کاربردی](tutorial.md) |
 | یک توزیع خاص را پیدا کنید | [پایه](reference/core.md)، [تبدیل‌ها](reference/transforms.md)، [تولیدشده](reference/generated.md)، [XG-G](reference/families.md)، [مشتق](reference/derived.md)، [شمارشی](reference/counts.md) |
+| بدانید هر فرمول از کجا آمده | [منابع](references.md) |
+| تغییرات را ببینید | [تغییرات نسخه‌ها](changelog.md) |
 
 ## انتخاب توزیع
 
