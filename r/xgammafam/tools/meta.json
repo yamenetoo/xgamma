@@ -1,0 +1,442 @@
+{
+ "dist": {
+  "xgamma": {
+   "title": "Xgamma",
+   "formula": "f(x)=\\frac{\\theta^2}{1+\\theta}\\left(1+\\frac{\\theta x^2}{2}\\right)e^{-\\theta x}",
+   "desc": "The one-parameter parent of the family: an Exp(θ) and Gamma(3, θ) mixture. Use it first for positive lifetimes.",
+   "source": "10.22237/jmasm/1462077420",
+   "status": "checked"
+  },
+  "xgamma_ext": {
+   "title": "Extended xgamma (master law)",
+   "formula": "f=w\\,\\mathrm{Ga}(\\alpha,\\theta)+(1-w)\\,\\mathrm{Ga}(\\alpha+2,\\theta),\\quad w=\\frac{\\theta}{\\theta+\\beta}",
+   "desc": "Three parameters: shape α, rate θ and mixing weight β (`mix`). The other core laws are special cases.",
+   "source": "arXiv:1909.01103",
+   "status": "checked"
+  },
+  "xgamma2": {
+   "title": "Two-parameter xgamma",
+   "formula": "f=w\\,\\mathrm{Ga}(\\alpha,\\theta)+(1-w)\\,\\mathrm{Ga}(\\alpha+2,\\theta),\\quad \\text{shape}=1,\\ w=\\frac{\\theta}{\\theta+\\alpha}",
+   "desc": "Adds a mixing parameter. The quasi and new-extended xgamma are the same law in other parameters.",
+   "source": "10.2991/jsta.2018.17.4.9",
+   "status": "checked"
+  },
+  "xgamma_weighted": {
+   "title": "Weighted xgamma",
+   "formula": "f_r(x)\\propto x^r f(x)",
+   "desc": "Size-biased sampling with weight x^r, for data where large values are more likely to be recorded.",
+   "source": "",
+   "status": "checked"
+  },
+  "xgamma_lengthbiased": {
+   "title": "Length-biased xgamma",
+   "formula": "f_1(x)\\propto x f(x)",
+   "desc": "The weighted law with r = 1.",
+   "source": "",
+   "status": "checked"
+  },
+  "xgamma_areabiased": {
+   "title": "Area-biased xgamma",
+   "formula": "f_2(x)\\propto x^2 f(x)",
+   "desc": "The weighted law with r = 2.",
+   "source": "",
+   "status": "checked"
+  },
+  "xgamma_power": {
+   "title": "Power xgamma",
+   "formula": "Y=X^{1/c},\\quad F_Y(y)=F(y^{c})",
+   "desc": "A power transform that changes the shape of the hazard and the weight of the tail.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma2_power": {
+   "title": "Power two-parameter xgamma",
+   "formula": "Y=X_2^{1/c}",
+   "desc": "Power transform of the two-parameter law (power quasi xgamma).",
+   "source": "10.1016/j.heliyon.2025.e41976",
+   "status": "definition"
+  },
+  "xgamma_inverse": {
+   "title": "Inverse xgamma",
+   "formula": "Y=1/X,\\quad F_Y(y)=S(1/y)",
+   "desc": "A heavy-tailed law; its mean does not exist.",
+   "source": "10.1007/s40745-019-00211-w",
+   "status": "checked"
+  },
+  "xgamma_geninverse": {
+   "title": "Generalised inverse xgamma",
+   "formula": "Y=X^{-1/c},\\quad F_Y(y)=S(y^{-c})",
+   "desc": "Inverse law with a power parameter; the moment of order m exists only for m < c.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_log": {
+   "title": "Log-xgamma",
+   "formula": "Y=e^{-X},\\quad F_Y(y)=S(-\\ln y)",
+   "desc": "A law on (0, 1) for proportions and rates.",
+   "source": "",
+   "status": "checked"
+  },
+  "xgamma2_log": {
+   "title": "Two-parameter log-xgamma",
+   "formula": "Y=e^{-X_2}",
+   "desc": "The (0, 1) version of the two-parameter law.",
+   "source": "10.1155/jom/2556529",
+   "status": "definition"
+  },
+  "xgamma_unit": {
+   "title": "Unit xgamma",
+   "formula": "Y=\\frac{X}{1+X},\\quad F_Y(y)=F\\!\\left(\\frac{y}{1-y}\\right)",
+   "desc": "A one-parameter law on (0, 1). It equals the odds XG-G member with a uniform baseline.",
+   "source": "10.53560/ppasa(59-1)636",
+   "status": "checked"
+  },
+  "xgamma_exponentiated": {
+   "title": "Exponentiated xgamma",
+   "formula": "G=F^{a}",
+   "desc": "The law of the maximum when a is a whole number.",
+   "source": "",
+   "status": "checked"
+  },
+  "xgamma_expgeneralized": {
+   "title": "Exponentiated generalised xgamma",
+   "formula": "G=(1-S^{a})^{b}",
+   "desc": "Two shape parameters act on the two tails.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_mo": {
+   "title": "Marshall-Olkin xgamma",
+   "formula": "G=\\frac{F}{F+tS}",
+   "desc": "Adds a tilt parameter t (`tilt`).",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_halflogistic": {
+   "title": "Half-logistic xgamma",
+   "formula": "G=\\frac{1-S^{\\lambda}}{1+S^{\\lambda}}",
+   "desc": "Type I half-logistic generator.",
+   "source": "",
+   "status": "assumed"
+  },
+  "xgamma_halflogistic_mo": {
+   "title": "Half-logistic Marshall-Olkin xgamma",
+   "formula": "G=\\mathrm{HL}_{\\lambda}(\\mathrm{MO}_{t}(F))",
+   "desc": "Two generators in sequence.",
+   "source": "",
+   "status": "assumed"
+  },
+  "xgamma_transmuted": {
+   "title": "Transmuted xgamma",
+   "formula": "G=(1+\\lambda)F-\\lambda F^{2},\\ |\\lambda|\\le1",
+   "desc": "A quadratic rank transmutation.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_inverse_transmuted": {
+   "title": "Transmuted inverse xgamma",
+   "formula": "G=(1+\\lambda)F_{inv}-\\lambda F_{inv}^{2}",
+   "desc": "The transmutation applied to the inverse law.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_alphapower": {
+   "title": "Alpha power xgamma",
+   "formula": "G=\\frac{a^{F}-1}{a-1}",
+   "desc": "a = 1 gives the baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_oddloglogistic": {
+   "title": "Odd log-logistic xgamma",
+   "formula": "G=\\frac{F^{a}}{F^{a}+S^{a}}",
+   "desc": "Can produce bimodal densities for small a.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_truncated": {
+   "title": "Truncated xgamma",
+   "formula": "G=\\frac{F-F(L)}{F(U)-F(L)}",
+   "desc": "Restricted to (L, U). The limits are known constants when fitting.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_equilibrium": {
+   "title": "Equilibrium xgamma",
+   "formula": "g(x)=S(x)/E[X]",
+   "desc": "The stationary law of the residual life in a renewal process.",
+   "source": "10.66721/99jshb97",
+   "status": "definition"
+  },
+  "xgamma_doubleweighted": {
+   "title": "Double weighted xgamma",
+   "formula": "g(x)\\propto x f(x)F(cx)",
+   "desc": "A doubly weighted density, computed by numerical quadrature.",
+   "source": "10.2478/bile-2026-0005",
+   "status": "assumed"
+  },
+  "xgamma_sum": {
+   "title": "Sum of xgamma variables",
+   "formula": "Z=X_1+\\dots+X_n",
+   "desc": "An exact gamma mixture; for total time of n independent stages.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_ratio": {
+   "title": "Ratio of xgamma variables",
+   "formula": "Z=X/Y",
+   "desc": "For independent X and Y with rates θ and θ₂.",
+   "source": "arXiv:2402.14377",
+   "status": "definition"
+  },
+  "xgamma_wrapped": {
+   "title": "Wrapped xgamma",
+   "formula": "g(\\phi)=\\sum_{k\\ge0}f(\\phi+2\\pi k)",
+   "desc": "A circular law for angles in [0, 2π).",
+   "source": "arXiv:1903.00177",
+   "status": "definition"
+  },
+  "xgamma2_geometric_min": {
+   "title": "Geometric compound (min)",
+   "formula": "Z=\\min(X_1,\\dots,X_N),\\ P(N=n)=(1-p)p^{n-1}",
+   "desc": "The minimum of a geometric number of two-parameter variables.",
+   "source": "10.2298/fil1916291s",
+   "status": "assumed"
+  },
+  "xgamma2_zpoisson_min": {
+   "title": "Poisson compound (min)",
+   "formula": "Z=\\min(X_1,\\dots,X_N),\\ N\\sim\\text{zero-truncated Poisson}(\\lambda)",
+   "desc": "The minimum of a zero-truncated Poisson number of variables.",
+   "source": "",
+   "status": "assumed"
+  },
+  "xgamma2_geometric_max": {
+   "title": "Geometric compound (max)",
+   "formula": "Z=\\max(X_1,\\dots,X_N),\\ P(N=n)=(1-p)p^{n-1}",
+   "desc": "The maximum of a geometric number of two-parameter variables.",
+   "source": "10.2298/fil1916291s",
+   "status": "assumed"
+  },
+  "xgamma2_zpoisson_max": {
+   "title": "Poisson compound (max)",
+   "formula": "Z=\\max(X_1,\\dots,X_N),\\ N\\sim\\text{zero-truncated Poisson}(\\lambda)",
+   "desc": "The maximum of a zero-truncated Poisson number of variables.",
+   "source": "",
+   "status": "assumed"
+  },
+  "xgamma_additive_burr12": {
+   "title": "Additive xgamma and Burr XII",
+   "formula": "S(x)=S_{XG}(x)\\,S_{Burr}(x)",
+   "desc": "Two competing failure causes: the hazards add.",
+   "source": "10.3390/sym16060659",
+   "status": "definition"
+  },
+  "xgamma_lindleyquasi": {
+   "title": "Lindley-quasi xgamma",
+   "formula": "f(x)=\\frac{\\theta e^{-\\theta x}}{(\\lambda+\\theta)^2}\\left[(\\lambda+\\theta)\\left(\\lambda+\\frac{\\theta^2x^2}{2}\\right)+\\theta(\\theta-1)(1+\\lambda x)\\right]",
+   "desc": "Accepted only where the expression is non-negative.",
+   "source": "10.55810/2313-0083.1088",
+   "status": "assumed"
+  },
+  "xgamma_lindleyquasi_weighted": {
+   "title": "Weighted Lindley-quasi xgamma",
+   "formula": "g(x)\\propto x^{r}f_{LQ}(x)",
+   "desc": "The Lindley-quasi law with weight x^r.",
+   "source": "10.2478/jamsi-2021-0001",
+   "status": "assumed"
+  },
+  "xg_exponential": {
+   "title": "XG-exponential",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a exponential baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_exponential": {
+   "title": "Odds XG-exponential",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a exponential baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_weibull": {
+   "title": "XG-Weibull",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a Weibull baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_weibull": {
+   "title": "Odds XG-Weibull",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a Weibull baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_lindley": {
+   "title": "XG-Lindley",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a Lindley baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_lindley": {
+   "title": "Odds XG-Lindley",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a Lindley baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_burr12": {
+   "title": "XG-Burr XII",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a Burr XII baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_burr12": {
+   "title": "Odds XG-Burr XII",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a Burr XII baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_normal": {
+   "title": "XG-normal",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a normal baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_normal": {
+   "title": "Odds XG-normal",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a normal baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_lomax": {
+   "title": "XG-Lomax",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a Lomax baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_lomax": {
+   "title": "Odds XG-Lomax",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a Lomax baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_frechet": {
+   "title": "XG-Fréchet",
+   "formula": "F(x)=F_{XG}(-\\log(1-G(x)))",
+   "desc": "XG-G member with a Fréchet baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "oxg_frechet": {
+   "title": "Odds XG-Fréchet",
+   "formula": "F(x)=F_{XG}\\!\\left(\\frac{G(x)}{1-G(x)}\\right)",
+   "desc": "Odds XG-G member with a Fréchet baseline.",
+   "source": "",
+   "status": "definition"
+  },
+  "xg_weibull_truncated": {
+   "title": "Right-truncated XG-Weibull",
+   "formula": "G(x)=F(x)/F(U),\\quad x<U",
+   "desc": "For studies that cannot observe beyond U.",
+   "source": "10.1063/5.0161683",
+   "status": "definition"
+  },
+  "xgamma_poisson": {
+   "title": "Poisson-xgamma",
+   "formula": "N\\mid\\Lambda\\sim\\mathrm{Poisson}(\\Lambda),\\ \\Lambda\\sim\\text{xgamma}_2",
+   "desc": "A Poisson mixture for overdispersed counts; a negative binomial mixture in closed form.",
+   "source": "10.3233/mas-200484",
+   "status": "checked"
+  },
+  "xgamma_poisson_zi": {
+   "title": "Zero-inflated Poisson-xgamma",
+   "formula": "P(0)=\\pi+(1-\\pi)p_0,\\quad P(k)=(1-\\pi)p_k",
+   "desc": "For data with more zeros than the mixture allows.",
+   "source": "10.1007/s11227-026-08763-4",
+   "status": "definition"
+  },
+  "xgamma_poisson_twosum": {
+   "title": "Poisson two-sum xgamma",
+   "formula": "\\Lambda=X_1+X_2",
+   "desc": "The Poisson rate is a sum of two xgamma variables.",
+   "source": "10.21608/cjmss.2026.447998.1337",
+   "status": "definition"
+  },
+  "xgamma_discrete1": {
+   "title": "Discrete xgamma I",
+   "formula": "P(k)=S(k)-S(k+1)",
+   "desc": "Survival discretisation: the integer part of a lifetime.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma_discrete2": {
+   "title": "Discrete xgamma II",
+   "formula": "P(k)=f(k)\\big/\\sum_{j\\ge0}f(j)",
+   "desc": "Probabilities proportional to the density.",
+   "source": "",
+   "status": "definition"
+  },
+  "xgamma2_discrete": {
+   "title": "Discrete two-parameter xgamma",
+   "formula": "P(k)=S_2(k)-S_2(k+1)",
+   "desc": "Discretised two-parameter law (discrete quasi xgamma).",
+   "source": "10.1007/s11009-019-09731-7",
+   "status": "definition"
+  },
+  "xgamma2_power_discrete": {
+   "title": "Discrete power xgamma",
+   "formula": "P(k)=S_2(k^{c})-S_2((k+1)^{c})",
+   "desc": "Discretised power law.",
+   "source": "10.1155/2024/1913285",
+   "status": "definition"
+  },
+  "xgamma_ext_discrete": {
+   "title": "Discrete extended xgamma",
+   "formula": "P(k)=S_{ext}(k)-S_{ext}(k+1)",
+   "desc": "Discretised master law.",
+   "source": "10.3934/math.2025277",
+   "status": "assumed"
+  },
+  "xgamma_poisson_lindleyquasi": {
+   "title": "Poisson Lindley-quasi",
+   "formula": "\\Lambda\\sim\\text{Lindley-quasi xgamma}",
+   "desc": "A Poisson mixture over the Lindley-quasi law.",
+   "source": "10.55810/2313-0083.1088",
+   "status": "assumed"
+  }
+ },
+ "example": {
+  "theta": 1.3,
+  "theta2": 0.8,
+  "alpha": 1.7,
+  "shape": 2.2,
+  "mix": 0.9,
+  "r": 1.5,
+  "power": 1.8,
+  "expo": 2.3,
+  "a": 1.6,
+  "b": 1.4,
+  "tilt": 0.6,
+  "lam": 0.7,
+  "lower": 0.3,
+  "upper": 4.0,
+  "c": 2.1,
+  "n": 3,
+  "p": 0.4,
+  "rate": 0.9,
+  "k": 1.7,
+  "s": 1.2,
+  "mu": 0.4,
+  "sigma": 1.1,
+  "pzero": 0.25
+ }
+}

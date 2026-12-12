@@ -1,0 +1,115 @@
+---
+title: "Getting started with xgammafam"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Getting started with xgammafam}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 6, fig.height = 3.6)
+```
+
+The package provides 59 distributions built on the xgamma law of Sen et al. (2016), with the usual R naming: `d`, `p`, `q`, `r` for density, distribution function, quantiles and random values, plus `h` (hazard) and `s` (survival).
+
+## First steps
+
+Parameters are recycled as in the functions of `stats`.
+
+```{r first}
+library(xgammafam)
+dxgamma(c(0.5, 1, 2), theta = 1.5)
+pxgamma(1, theta = 1.5)
+qxgamma(c(0.25, 0.5, 0.75), theta = 1.5)
+set.seed(1)
+rxgamma(5, theta = 1.5)
+```
+
+## Shapes of the density
+
+The rate `theta` moves the mass towards zero as it grows.
+
+```{r curve}
+x <- seq(0.01, 6, length.out = 300)
+plot(x, dxgamma(x, 0.7), type = "l", ylim = c(0, 1), ylab = "density")
+lines(x, dxgamma(x, 1.3), col = "firebrick", lty = 2)
+lines(x, dxgamma(x, 2.5), col = "steelblue", lty = 3)
+legend("topright", c("theta = 0.7", "theta = 1.3", "theta = 2.5"),
+       col = c("black", "firebrick", "steelblue"), lty = 1:3, bty = "n")
+```
+
+## Choosing a distribution
+
+Each distribution has a verification *status*: `checked` (compared with a source that was read), `definition` (standard definition of the construction) or `assumed` (check the formula before citing).
+
+```{r catalogue}
+cat_ <- xg_catalogue()
+nrow(cat_)
+head(cat_, 8)
+table(cat_$status)
+```
+
+## By name, and moments
+
+`xg_d()` and friends take the distribution name, convenient inside loops.
+
+```{r generic}
+xg_d(1, "xg_weibull", theta = 1.2, k = 2, s = 1)
+xg_moments("xgamma2", theta = 1.5, alpha = 2)
+```
+
+## Fitting
+
+`xg_fit()` returns a model object with `coef`, `vcov`, `confint`, `logLik`, `AIC`, `BIC`, `summary` and `plot` methods.
+
+```{r fit}
+set.seed(3)
+y <- rxgamma(300, theta = 1.5)
+fit <- xg_fit(y, "xgamma")
+fit
+confint(fit)
+plot(fit)
+```
+
+## Other estimation methods
+
+Seven estimators are available for complete data.
+
+```{r methods}
+sapply(c("mle", "mom", "lse", "wlse", "cvm", "ad", "mps"),
+       function(m) coef(xg_fit(y, "xgamma", method = m))[["theta"]])
+```
+
+## Censored data
+
+Right, left and interval censoring are handled by maximum likelihood.
+
+```{r censor}
+set.seed(4)
+limit <- rexp(length(y), 0.2)
+coef(xg_fit(pmin(y, limit), "xgamma", censored = limit < y))
+# interval-censored: only the interval of each value is known
+low <- floor(y * 4) / 4
+coef(xg_fit(NULL, "xgamma", interval = cbind(low, low + 0.25)))
+```
+
+## Comparing models and goodness of fit
+
+p-values are obtained by refitting bootstrap samples; use a few hundred or more in real work.
+
+```{r compare}
+xg_compare(y, c("xgamma", "xgamma2", "xg_weibull"))
+set.seed(5)
+xg_gof(xg_fit(y[1:100], "xgamma"), B = 39)
+```
+
+## Your own baseline
+
+`xg_g()` and `odds_xg_g()` build the two generator families on any continuous baseline.
+
+```{r custom}
+g <- xg_g(pbase = function(q) pgamma(q, 2), dbase = function(x) dgamma(x, 2), theta = 1.2)
+g$d(1)
+g$q(0.5)
+```

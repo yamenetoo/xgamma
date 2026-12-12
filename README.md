@@ -52,6 +52,14 @@ xg.compare(data, [xg.xgamma_unit, xg.xgamma_log])
 The test suite checks internal consistency (mass, cdf, quantiles, sampling). It does not prove that a
 construction matches the paper that named it.
 
+## R package
+
+The same 59 distributions are available in R as `xgammafam`, in [`r/xgammafam`](r/xgammafam) (not yet on CRAN):
+
+```r
+remotes::install_github("yamenetoo/xgamma", subdir = "r/xgammafam")
+```
+
 ## العربية
 
 حزمة لتوزيع Xgamma وتعميماته (59 توزيعاً) بواجهة `scipy.stats`، مع التقدير للبيانات الكاملة والمراقبة

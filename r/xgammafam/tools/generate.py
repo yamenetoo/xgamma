@@ -1,0 +1,185 @@
+"""Write R/distributions.R (d/p/q/r/h/s functions and their help pages).
+
+    python tools/generate.py      # reads tools/meta.json and the family registry in R
+"""
+import json
+import pathlib
+import re
+import subprocess
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PKG = ROOT
+meta = json.loads((ROOT / "tools" / "meta.json").read_text(encoding="utf-8"))
+script = ('e <- new.env(); for (f in c("law.R","family.R")) sys.source(file.path("%s", "R", f), e); '
+          'for (n in names(e$FAMILY)) cat(n, paste(e$FAMILY[[n]]$pars, collapse=","), e$FAMILY[[n]]$discrete, '
+          'e$FAMILY[[n]]$status, sep="|", fill=TRUE)') % PKG
+rows = [line.split("|") for line in subprocess.run(["Rscript", "-e", script], capture_output=True, text=True,
+                                                   check=True).stdout.split()]
+
+SHORT = dict(xgamma="xg", xgamma_ext="xgx", xgamma2="xg2", xgamma_weighted="xgw", xgamma_log="xgl",
+             xgamma_unit="xgu", xgamma_poisson="xgpois")
+PAR = {
+    "theta": "Rate of the xgamma law, positive.",
+    "theta2": "Rate of the variable in the denominator, positive.",
+    "alpha": "Mixing parameter of the two-parameter law, non-negative.",
+    "shape": "Gamma shape, positive.",
+    "mix": "Mixing weight, non-negative.",
+    "r": "Order of the weight \\eqn{x^r}, non-negative.",
+    "power": "Power parameter, positive.",
+    "expo": "Exponent applied to the distribution function, positive.",
+    "a": "Shape parameter of the generator, positive.",
+    "b": "Second shape parameter of the generator, positive.",
+    "tilt": "Marshall-Olkin tilt parameter, positive.",
+    "lam": "Parameter lambda, positive.",
+    "lower": "Lower truncation limit, non-negative.",
+    "upper": "Upper truncation limit, larger than the lower limit.",
+    "c": "Shape parameter \\eqn{c}, positive.",
+    "m": "Number of terms in the sum, a positive whole number.",
+    "prob": "Parameter \\eqn{p} of the geometric number, in (0, 1).",
+    "pzero": "Probability of an extra zero, in [0, 1].",
+    "rate": "Rate of the exponential baseline, positive.",
+    "k": "Shape of the baseline, positive.",
+    "s": "Scale of the baseline, positive.",
+    "mu": "Mean of the normal baseline.",
+    "sigma": "Standard deviation of the normal baseline, positive.",
+}
+
+
+def par_text(name, p):
+    if p == "lam" and "transmuted" in name:
+        return "Transmutation parameter lambda, in [-1, 1]."
+    if p == "lam" and "zpoisson" in name:
+        return "Rate of the zero-truncated Poisson number, positive."
+    if p == "lam" and "lindleyquasi" in name:
+        return "Parameter lambda, non-negative where the density stays non-negative."
+    if p == "c" and name == "xgamma_doubleweighted":
+        return "Constant \\eqn{c} of the second weight, positive."
+    if p == "k" and name.endswith("burr12"):
+        return "Second shape parameter of the Burr XII law, positive."
+    return PAR[p]
+
+
+def support(name):
+    if name in ("xgamma_log", "xgamma2_log", "xgamma_unit"):
+        return "\\eqn{(0, 1)}"
+    if name == "xgamma_wrapped":
+        return "\\eqn{[0, 2\\pi)}"
+    if name == "xgamma_truncated":
+        return "\\eqn{(lower, upper)}"
+    if name == "xg_weibull_truncated":
+        return "\\eqn{(0, upper)}"
+    if name.endswith("_normal"):
+        return "the real line"
+    return "\\eqn{(0, \\infty)}"
+
+
+def ascii_math(t):
+    for _ in range(4):
+        t = re.sub(r"\\frac\{((?:[^{}]|\{[^{}]*\})*)\}\{((?:[^{}]|\{[^{}]*\})*)\}", r"(\1)/(\2)", t)
+    t = re.sub(r"\\(?:mathrm|text)\{([^{}]*)\}", r"\1", t)
+    for a, b in [("\\left", ""), ("\\right", ""), ("\\!", ""), ("\\,", " "), ("\\quad", "  "), ("\\ ", " "),
+                 ("\\infty", "Inf"), ("\\le", "<="), ("\\ge", ">="), ("\\sim", "~"), ("\\dots", "..."),
+                 ("\\propto", "proportional to")]:
+        t = t.replace(a, b)
+    t = re.sub(r"\\([A-Za-z]+)", r"\1", t)
+    return t.replace("{", "(").replace("}", ")")
+
+
+def rd(t):
+    return t.replace("%", "\\%").replace("@", "@@")
+
+
+def plain(t):
+    t = t.replace("θ₂", "theta2").replace("θ", "theta").replace("α", "alpha").replace("β", "beta").replace("π", "pi")
+    return rd(re.sub(r"`([^`]*)`", r"\\code{\1}", t))
+
+
+STATUS = dict(checked="checked: the formulas were compared with a source that was read.",
+              definition="definition: built from the standard definition of the construction; not compared with "
+                         "the paper that introduced it.",
+              assumed="assumed: the source was not read or its text was unreliable; check the formula before "
+                      "citing results.")
+
+
+def source(src):
+    if not src:
+        return None
+    if src.startswith("arXiv:"):
+        return "\\href{https://arxiv.org/abs/%s}{%s}" % (src[6:], src)
+    return "\\doi{%s}" % src.replace("%", "\\%")
+
+
+def value(p):
+    return meta["example"]["p" if p == "prob" else "n" if p == "m" else p]
+
+
+out = ["# Generated by tools/generate.py - do not edit by hand.", ""]
+for name, pars, disc, status in rows:
+    pars, disc, info = pars.split(","), disc == "TRUE", meta["dist"][name]
+    short = SHORT.get(name)
+    args = ", ".join(pars)
+    named = ", ".join(f"{p} = {p}" for p in pars)
+    ex = ", ".join(f"{p} = {value(p)}" for p in pars)
+    title = info["title"].replace("Extended xgamma (master law)", "Extended xgamma")
+    x = "0:4" if disc else "c(0.2, 0.5, 0.9)"
+    mass = "probability mass" if disc else "density"
+    doc = [f"{title} distribution", "",
+           f"{mass.capitalize()}, distribution function, quantile function, random generation, hazard rate and "
+           f"survival function of the {title} distribution.", ""]
+    doc += [f"@name {name}", f"@rdname {name}",
+            "@param x,q Vector of " + ("counts." if disc else "quantiles."),
+            "@param p Vector of probabilities.",
+            "@param n Number of observations. If \\code{length(n) > 1}, the length is used."]
+    for p in pars:
+        doc.append(f"@param {p} {par_text(name, p)}")
+    doc += ["@param log,log.p Logical; if \\code{TRUE}, probabilities are given as logarithms.",
+            "@param lower.tail Logical; if \\code{TRUE} (default), probabilities are \\eqn{P(X \\le x)}, "
+            "otherwise \\eqn{P(X > x)}.", "",
+            "@details", plain(info["desc"]), "",
+            "\\deqn{%s}{%s}" % (rd(info["formula"]), rd(ascii_math(info["formula"]))), "",
+            "Here \\eqn{F}, \\eqn{f} and \\eqn{S} on the right-hand side are the distribution function, density and "
+            "survival function of the law being transformed (the xgamma law unless the formula says otherwise), and "
+            "\\eqn{G} is a baseline distribution function or, for the generators, the new one.", "",
+            "Support: %s. Parameters may be vectors; they are recycled with the first argument." % (
+                "the counts 0, 1, 2, ..." if disc else support(name)), "",
+            "Verification status, " + STATUS[status]]
+    if short:
+        doc += ["", "\\code{%s} to \\code{%s} are short names of the same functions." % ("d" + short, "s" + short)]
+    doc += ["",
+            f"@return \\code{{d{name}}} gives the {mass}, \\code{{p{name}}} the distribution function, "
+            f"\\code{{q{name}}} the quantile function, \\code{{r{name}}} random values, \\code{{h{name}}} the hazard "
+            f"rate and \\code{{s{name}}} the survival function. The result is a numeric vector; parameters outside "
+            "their domain give \\code{NaN} with a warning."]
+    if source(info["source"]):
+        doc += ["@references " + source(info["source"])]
+    doc += ["@seealso \\code{\\link{xg_fit}}, \\code{\\link{xg_moments}}, \\code{\\link{xg_catalogue}}",
+            "@keywords distribution", "@examples",
+            f"d{name}({x}, {ex})",
+            f"p{name}({x}, {ex})",
+            f"q{name}(c(0.25, 0.5, 0.75), {ex})",
+            "set.seed(1)",
+            f"r{name}(5, {ex})",
+            "@export"]
+    out += [("#' " + l).rstrip() for l in doc]
+    funs = [("d", f"x, {args}, log = FALSE", f'xg_d(x, "{name}", {named}, log = log)'),
+            ("p", f"q, {args}, lower.tail = TRUE, log.p = FALSE",
+             f'xg_p(q, "{name}", {named}, lower.tail = lower.tail, log.p = log.p)'),
+            ("q", f"p, {args}, lower.tail = TRUE, log.p = FALSE",
+             f'xg_q(p, "{name}", {named}, lower.tail = lower.tail, log.p = log.p)'),
+            ("r", f"n, {args}", f'xg_r(n, "{name}", {named})'),
+            ("h", f"x, {args}", f'xg_h(x, "{name}", {named})'),
+            ("s", f"x, {args}", f'xg_s(x, "{name}", {named})')]
+    for i, (pre, sig, body) in enumerate(funs):
+        if i:
+            out += [f"#' @rdname {name}", "#' @export"]
+        line = f"{pre}{name} <- function({sig}) {body}"
+        if len(line) > 110:
+            line = f"{pre}{name} <- function({sig})\n  {body}"
+        out.append(line)
+        out.append("")
+    if short:
+        for pre, *_ in funs:
+            out += [f"#' @rdname {name}", "#' @export", f"{pre}{short} <- {pre}{name}", ""]
+
+(PKG / "R" / "distributions.R").write_text("\n".join(out), encoding="utf-8")
+print(len(rows), "distributions written")
