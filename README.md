@@ -6,6 +6,14 @@ familiar `scipy.stats` interface, fitting for complete and censored data, and go
 **Documentation:** <https://yamenetoo.github.io/xgamma/> ([العربية](https://yamenetoo.github.io/xgamma/ar/) ·
 [فارسی](https://yamenetoo.github.io/xgamma/fa/))
 
+## Explore the distributions
+
+![Xgamma distribution illustration](docs/img/xgamma.png)
+
+[Getting started](docs/getting-started.md) · [Estimation guide](docs/estimation.md) · [API reference](docs/api.md) · [R package](r/xgammafam/README.md) · [Citation metadata](CITATION.cff)
+
+This is alpha-stage research software. Consult the verification status below before choosing a distribution for publication or applied analysis.
+
 ## Install
 
     pip install xgamma
@@ -59,6 +67,7 @@ The same 59 distributions are available in R as `xgammafam`, in [`r/xgammafam`](
 [![R-CMD-check](https://github.com/yamenetoo/xgamma/actions/workflows/r-check.yml/badge.svg)](https://github.com/yamenetoo/xgamma/actions/workflows/r-check.yml)
 
 ```r
+install.packages("remotes")
 remotes::install_github("yamenetoo/xgamma", subdir = "r/xgammafam")
 ```
 
