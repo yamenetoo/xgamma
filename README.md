@@ -84,3 +84,11 @@ remotes::install_github("yamenetoo/xgamma", subdir = "r/xgammafam")
 ## Licence and author
 
 GPL-3.0-or-later. M. Yamen AL-Mohamad, Department of Statistics, University of Tabriz.
+
+## Related distribution and inference software
+
+- [Statistical-Repository](https://github.com/yamenetoo/Statistical-Repository) — Distribution families, reliability and bootstrap inference.
+- [neural-distribution-transformation](https://github.com/yamenetoo/neural-distribution-transformation) — Monotone neural estimation of quantile maps.
+- [fuzzysample](https://github.com/yamenetoo/fuzzysample) — Fuzzy random-number simulation and statistical inference.
+
+If this software helps your research or teaching, consider starring the relevant repository and citing the applicable work.
