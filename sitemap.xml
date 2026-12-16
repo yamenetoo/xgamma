@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/api/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/api/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/api/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/changelog/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/changelog/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/estimation/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/estimation/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/faq/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/faq/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/faq/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/generators/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/generators/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/generators/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/generators/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/getting-started/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/references/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/references/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/references/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/references/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/theory/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/theory/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/theory/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/theory/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/tutorial/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/tutorial/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/core/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/core/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/counts/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/counts/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/derived/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/derived/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/families/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/families/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/generated/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/generated/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/reference/transforms/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/transforms/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/api/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/api/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/changelog/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/changelog/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/estimation/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/estimation/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/faq/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/faq/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/generators/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/generators/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/generators/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/generators/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/getting-started/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/references/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/references/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/references/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/references/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/theory/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/theory/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/theory/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/theory/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/tutorial/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/tutorial/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/core/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/core/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/counts/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/counts/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/derived/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/derived/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/families/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/families/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/generated/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/generated/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/ar/reference/transforms/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/transforms/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/api/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/api/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/api/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/changelog/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/changelog/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/estimation/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/estimation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/estimation/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/faq/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/faq/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/faq/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/generators/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/generators/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/generators/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/generators/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/getting-started/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/references/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/references/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/references/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/references/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/theory/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/theory/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/theory/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/theory/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/tutorial/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/tutorial/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/tutorial/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/core/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/core/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/core/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/counts/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/counts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/counts/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/derived/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/derived/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/derived/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/families/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/families/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/families/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/generated/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/generated/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/generated/"/>
+    </url>
+    <url>
+        <loc>https://yamenetoo.github.io/xgamma/fa/reference/transforms/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/xgamma/fa/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/xgamma/ar/reference/transforms/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/xgamma/reference/transforms/"/>
+    </url>
+</urlset>

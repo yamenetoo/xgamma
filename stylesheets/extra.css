@@ -1,0 +1,20 @@
+/* Vazirmatn (SIL Open Font License, see ../fonts/Vazirmatn-OFL.txt) */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+/* Arabic and Persian pages: a font with full Arabic-script coverage */
+[dir="rtl"] { --md-text-font: "Vazirmatn"; }
+[dir="rtl"] .md-typeset { line-height: 1.9; }
+/* formulas and code always read left to right */
+[dir="rtl"] .arithmatex,
+[dir="rtl"] .md-typeset code,
+[dir="rtl"] .md-typeset pre { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] .md-typeset div.arithmatex { text-align: center; }
+/* keep signs of numbers and DOIs in their own order */
+[dir="rtl"] .md-typeset td { unicode-bidi: plaintext; }
+[dir="rtl"] .md-typeset a[href^="https://doi.org"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+/* figures are drawn on white */
+.md-typeset img[src$=".png"] { background: #fff; border-radius: 4px; }
